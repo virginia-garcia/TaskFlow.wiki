@@ -28,4 +28,4 @@ Una issue pasa a **Done** solo si cumple **todo** esto:
 - [ ] Todas las issues del milestone están en **Done**.
 - [ ] README actualizado.
 - [ ] Wiki completa.
-- [ ] Release `v1.0` creada y link enviado antes del congelamiento.
+
