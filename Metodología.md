@@ -23,9 +23,9 @@ Usé una metodología **ágil**, combinando **Kanban** con algunas prácticas de
 | Práctica Scrum | Adaptación en TaskFlow |
 |---|---|
 | Product Backlog | Columna **Backlog** del tablero con todas las issues |
-| Sprint | Iteraciones cortas: 1) corrección de errores, 2) CRUD, 3) documentación y entrega (ver [[Cronograma]]) |
+| Sprint | Iteraciones cortas: 1) corrección de errores, 2) CRUD, 3) documentación y entrega|
 | Sprint Goal | Cada iteración tiene un objetivo claro (ej.: "la API lista tareas sin errores") |
 | Daily | Revisión rápida del tablero al empezar a trabajar: qué terminé, qué sigo, qué me bloquea |
 | Sprint Review | Probar la app completa al cerrar cada iteración (columna **Review**) |
 | Incremento | Cada PR mergeado deja `main` funcionando |
-| Definition of Done | Ver [[Definition of Done]] |
+
