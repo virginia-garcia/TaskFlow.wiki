@@ -1,18 +1,7 @@
 # Issues y Milestone
 
-## Issues: una por error o funcionalidad
 
-Cada cosa a hacer es una **issue**. Tiene:
-
-- **Título** corto y claro (qué hay que hacer o qué falla).
-- **Descripción**: archivo, qué pasa, mensaje de error si lo hay.
-- **Criterio de aceptación**: cómo sé que está terminada.
-- **Labels** para clasificarla.
-- **Assignee**: quién la toma.
-- **Milestone**: a qué entrega pertenece.
-- **Link al PR** que la resuelve (`Closes #N` en el PR cierra la issue automáticamente al mergear).
-
-### Labels
+## Labels
 
 | Label | Uso |
 |---|---|
@@ -26,44 +15,41 @@ Cada cosa a hacer es una **issue**. Tiene:
 
 ### Lista de issues del proyecto
 
-(En GitHub, issues y PRs comparten numeración: los PRs son #1 a #8 y las issues #9 a #26.)
+(En GitHub, issues y PRs comparten numeración: los PRs son #1 a #8 y las issues van de #15 a #31.)
 
 **Errores de la consigna (bug)**
 
-| Issue | Capa | PR |
-|---|---|---|
-| Modelo con nombre en plural: `Tareas` → `Tarea` | Backend | #1 |
-| `CharField` con `max_lenght` mal escrito | Backend | #1 |
-| Serializer expone `completado` en vez de `completada` | Backend | #1 |
-| Falta `many=True` al serializar el listado | Backend | #1 |
-| `getTareas()` usa `apiUrl` sin `this.` | Frontend | #2 |
-| `crearTarea()` usa `apiUrl` sin `this.` | Frontend | #2 |
-| El componente asigna a `this.tarea` en vez de `this.tareas` | Frontend | #5 |
-| Componente no standalone y sin `CommonModule` | Frontend | #3 |
+| Issue | Título | Capa | PR |
+|---|---|---|---|
+| #15 | Modelo con nombre en plural: Tareas en vez de Tarea | Backend | #1 |
+| #16 | Error de escritura en el largo máximo del título | Backend | #1 |
+| #17 | El estado de la tarea tiene un nombre distinto en el serializer | Backend | #1 |
+| #18 | La API no puede devolver la lista de tareas | Backend | #1 |
+| #19 | El servicio de Angular no encuentra la dirección de la API al listar | Frontend | #2 |
+| #20 | El servicio de Angular no encuentra la dirección de la API al crear | Frontend | #2 |
+| #21 | El componente guarda las tareas en una variable equivocada | Frontend | #5 |
+| #22 | El componente de la lista no puede recorrer las tareas | Frontend | #3 |
 
 **Funcionalidades (enhancement)**
 
-| Issue | PR |
-|---|---|
-| Estructura del frontend Angular | #4 |
-| Interfaz `Tarea` en lugar de `any` | #6 |
-| Formulario para crear tareas | #6 |
-| Editar y eliminar tareas (API + Angular) | #6, #7 |
-| Marcar tarea como completada / pendiente | #7 |
-| Estilos del formulario y la lista | #8 |
-| Base de datos MySQL, CORS y conexión en `settings.py` | commit inicial |
+| Issue | Título | PR |
+|---|---|---|
+| #23 | Armar la estructura base del frontend en Angular | #4 |
+| #24 | Definir cómo es una tarea en el frontend | #6 |
+| #25 | Agregar un formulario para crear tareas | #6 |
+| #26 | Poder editar y eliminar tareas | #6, #7 |
+| #27 | Marcar una tarea como completada o pendiente | #7 |
+| #28 | Mejorar el diseño de la pantalla | #8 |
+| #29 | Conectar la base de datos y permitir el acceso desde Angular | commit inicial |
 
 **Gestión y documentación**
 
-| Issue |
-|---|
-| Documentar la gestión del proyecto en la Wiki |
-| README con instrucciones de instalación y ejecución |
-| Prueba integral y merge final a `main` (release v1.0) |
+| Issue | Título | Estado |
+|---|---|---|
+| #30 | Documentar la gestión del proyecto en la Wiki | In progress |
+| #31 | Prueba final y entrega de la versión definitiva | To do |
 
-## Milestone "Entrega final"
-
-Un **milestone** agrupa las issues que tienen que estar listas para una fecha. GitHub muestra el porcentaje de avance según cuántas están cerradas.
+#### Milestone "Entrega final"
 
 - **Nombre:** Entrega final
 - **Objetivo:** errores corregidos, CRUD completo y gestión documentada.
