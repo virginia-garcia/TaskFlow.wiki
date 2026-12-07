@@ -28,10 +28,3 @@ La gestión se organizó con **GitHub como si trabajara junto a otro desarrollad
 3. [[Issues y Milestone]]
 4. [[Flujo de trabajo con Git]]
 
-## Links rápidos
-
-- Código: [repositorio](https://github.com/virginia-garcia/TaskFlow)
-- Issues: [lista de issues](https://github.com/virginia-garcia/TaskFlow/issues)
-- Milestone: [Entrega final](https://github.com/virginia-garcia/TaskFlow/milestones)
-- Pull Requests: [PRs](https://github.com/virginia-garcia/TaskFlow/pulls?q=is%3Apr)
-- Tablero: pestaña **Projects** del repositorio
