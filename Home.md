@@ -26,10 +26,7 @@ La gestión se organizó con **GitHub como si trabajara junto a otro desarrollad
 1. [[Metodología]]
 2. [[Roles y equipo]]
 3. [[Issues y Milestone]]
-4. [[Tablero Kanban]]
-5. [[Flujo de trabajo con Git]]
-6. [[Definition of Done]]
-7. [[Cronograma]]
+4. [[Flujo de trabajo con Git]]
 
 ## Links rápidos
 
